@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import type { Loader } from 'astro/loaders';
 import { parse as parseBibtex } from '@retorquere/bibtex-parser';
+import { cleanBibtex } from './cleanBibtex';
 
 interface BibtexLoaderOptions {
   /** Path to the .bib file, relative to the Astro project root. */
@@ -83,7 +84,7 @@ export function bibtexLoader({ filePath }: BibtexLoaderOptions): Loader {
             video: entry.fields.video as string | undefined,
             tweet: entry.fields.tweet as string | undefined,
             award: entry.fields.award as string | undefined,
-            raw: entry.input,
+            raw: cleanBibtex(entry.input, entry.type, entry.key),
           },
         });
         store.set({ id: entry.key, data });

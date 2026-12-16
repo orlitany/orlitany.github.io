@@ -212,6 +212,21 @@ def generate_advising_tex():
     return "\n".join(lines)
 
 
+def generate_thesis_examiner_tex():
+    with open(os.path.join(CV_FILES, "thesis_examiner.json")) as f:
+        theses = json.load(f)
+
+    n_phd = sum(t["degree"] == "PhD" for t in theses)
+    n_msc = sum(t["degree"] == "MSc" for t in theses)
+    entries = "; ".join(
+        f"{t['name']}, {t['degree']} ({t['institution']})" for t in theses
+    )
+    return (
+        f"\\item Thesis Examiner ({len(theses)} theses: {n_phd} PhD, {n_msc} MSc): "
+        f"{entries}.\n"
+    )
+
+
 def main():
     print("Generating publications.tex...", flush=True)
     publications_tex = generate_publications_tex()
@@ -233,6 +248,12 @@ def main():
     with open(advising_path, "w") as f:
         f.write(advising_tex)
     print(f"  Written: {advising_path}", flush=True)
+
+    print("Generating thesis_examiner.tex...", flush=True)
+    thesis_examiner_path = os.path.join(LATEX_DIR, "thesis_examiner.tex")
+    with open(thesis_examiner_path, "w") as f:
+        f.write(generate_thesis_examiner_tex())
+    print(f"  Written: {thesis_examiner_path}", flush=True)
 
     print("Compiling cv.tex with tectonic...", flush=True)
     result = subprocess.run(

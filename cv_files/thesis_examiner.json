@@ -1,0 +1,22 @@
+[
+  { "name": "Harel Yedid", "degree": "MSc", "institution": "Technion" },
+  { "name": "Ron Rephaeli", "degree": "MSc", "institution": "Technion" },
+  { "name": "Liav Hen", "degree": "MSc", "institution": "TAU" },
+  { "name": "Etai Sella", "degree": "MSc", "institution": "TAU" },
+  { "name": "Yarin Bar", "degree": "MSc", "institution": "Technion" },
+  { "name": "Yanai Soker", "degree": "MSc", "institution": "Technion" },
+  { "name": "Shengyu Huang", "degree": "PhD", "institution": "ETH Zurich" },
+  { "name": "Marco Fumero", "degree": "PhD", "institution": "University of Rome" },
+  { "name": "Maxim Maximov", "degree": "PhD", "institution": "TUM" },
+  { "name": "Evin Pınar Ornek", "degree": "PhD", "institution": "TUM" },
+  { "name": "Edan Kinderman", "degree": "MSc", "institution": "Technion" },
+  { "name": "Saar Tsour", "degree": "MSc", "institution": "Technion" },
+  { "name": "Itay Segev", "degree": "MSc", "institution": "Technion" },
+  { "name": "Gilad Nurko", "degree": "MSc", "institution": "Technion" },
+  { "name": "Itshak Blau", "degree": "PhD", "institution": "Technion" },
+  { "name": "Amit Vaisman", "degree": "MSc", "institution": "Technion", "year": 2026 },
+  { "name": "Chen Tasker", "degree": "MSc", "institution": "Technion", "year": 2026 },
+  { "name": "Hodaya Rabinovich", "degree": "MSc", "institution": "Technion", "year": 2026 },
+  { "name": "Guy Bar-Shalom", "degree": "PhD", "institution": "Technion", "year": 2026 },
+  { "name": "Kfir Eliyahu", "degree": "MSc", "institution": "Technion", "year": 2026 }
+]

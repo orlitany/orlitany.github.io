@@ -1,6 +1,10 @@
 {
   "news": [
     {
+      "date": "Dec 17, 2026",
+      "text": "Four papers accepted to ICLR 2027!"
+    },
+    {
       "date": "Sep 25, 2026",
       "text": "Two papers accepted to NeurIPS 2026!"
     },

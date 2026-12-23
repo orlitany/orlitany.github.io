@@ -1,6 +1,19 @@
 {
     "events": [
         {
+            "name": "8th Workshop and Challenge on Open-World 3D Scene Understanding and Generation",
+            "venue": "CVPR",
+            "year": "2027",
+            "type": "workshop",
+            "link": "https://opensun3d.github.io/index.html"
+        },
+        {
+            "name": "Workshop on Automotive Radar",
+            "venue": "CVPR",
+            "year": "2027",
+            "type": "workshop"
+        },
+        {
             "name": "6th Workshop on Open-Vocabulary 3D Scene Understanding", 
             "venue": "CVPR",
             "year": "2026",

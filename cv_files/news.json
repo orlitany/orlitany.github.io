@@ -1,6 +1,10 @@
 {
   "news": [
     {
+      "date": "Dec 23, 2026",
+      "text": "Two <a href=\"#workshops\">workshops</a> accepted at CVPR 2027: Open-World 3D Scene Understanding and Generation, and Automotive Radar."
+    },
+    {
       "date": "Dec 17, 2026",
       "text": "Four papers accepted to ICLR 2027!"
     },
